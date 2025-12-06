@@ -1,0 +1,24 @@
+# FastAPI Core
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+
+# Database - Use latest psycopg3 with binary support for Python 3.13
+psycopg[binary]>=3.2.0
+SQLAlchemy>=2.0.36
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+
+# CORS & Middleware
+python-dotenv==1.0.0
+
+# Date/Time
+python-dateutil==2.8.2
+
+# Testing (optional)
+pytest==7.4.4
+httpx==0.26.0
